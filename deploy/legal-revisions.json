@@ -1,19 +1,19 @@
 {
   "documents": {
     "guidelines": {
-      "date": "2026-09-12",
+      "date": "2026-09-14",
       "reaccept": "silent",
-      "sha256": "26f170b48c9021f92e6aafb158c126e516e5c9ddef90526669ff0973318b0454"
+      "sha256": "81c4efa69e51cd0ca280b2104319b44e54d8058c417eff3e866dc7c7943a574e"
     },
     "privacy": {
-      "date": "2026-09-12",
+      "date": "2026-09-14",
       "reaccept": "required",
-      "sha256": "b817d291e2cc4b993d99d78f0e4bc809c40bf508b6a10764805d73f16eae6f00"
+      "sha256": "31a1828e3fd299297918fb36fe528a1eb4d779b81adf60262bce7990ba1b9811"
     },
     "terms": {
-      "date": "2026-09-12",
+      "date": "2026-09-14",
       "reaccept": "required",
-      "sha256": "7ca28bcd36261a8a90137d6a8e0553bd271b29c2cc16d64758bab7dd6405e152"
+      "sha256": "8eb9ed27c86fcd79fa967353cdd39aec6bb718adfda5606ea1585390336e6080"
     }
   }
 }
