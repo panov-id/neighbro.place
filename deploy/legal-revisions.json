@@ -6,14 +6,14 @@
       "sha256": "81c4efa69e51cd0ca280b2104319b44e54d8058c417eff3e866dc7c7943a574e"
     },
     "privacy": {
-      "date": "2026-09-14",
+      "date": "2026-09-15",
       "reaccept": "required",
-      "sha256": "31a1828e3fd299297918fb36fe528a1eb4d779b81adf60262bce7990ba1b9811"
+      "sha256": "5b53d873df0658e80412d2a40198e26ea9c828da650ed1d1e813020d22775ce9"
     },
     "terms": {
-      "date": "2026-09-14",
+      "date": "2026-09-15",
       "reaccept": "required",
-      "sha256": "8eb9ed27c86fcd79fa967353cdd39aec6bb718adfda5606ea1585390336e6080"
+      "sha256": "8d38e544f0be18a597e7d79f13a83029fca3c2018f6b21ea66182fcbba759825"
     }
   }
 }
