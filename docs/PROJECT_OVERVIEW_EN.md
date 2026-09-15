@@ -68,7 +68,7 @@ NEIGHBRO sits in an empty niche between "dating" and "district chat": not about 
 
 ## 4. Design
 
-Black and white, high contrast, on purpose. Neo-brutalism: hard borders, sharp corners, blur-free shadows. Users control contrast and switch light/dark themes themselves. One accent colour per face over the monochrome base: NEIGHBRO uses **warm gold/bronze** (sosed.place uses red). Headings in the Unbounded typeface.
+Black and white, high contrast, on purpose. Neo-brutalism: hard borders, sharp corners, blur-free shadows. Users control contrast and switch light/dark themes themselves. A set of accents per face over the monochrome base, and the person chooses within it (screen 22, 2026-09-15): NEIGHBRO defaults to **warm gold/bronze**, sosed.place to terracotta. Headings in the Unbounded typeface.
 
 ---
 
