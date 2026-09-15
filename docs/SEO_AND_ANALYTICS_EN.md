@@ -47,9 +47,9 @@ Repositories:
       no identifier, and nothing on the device but a `sessionStorage` flag that dies with
       the tab. The referrer is cut to its host, the width to a bucket. Own first-view
       key: `nb-seen`. Read in the panel on the "Page views" page.
-- [x] **GA4 behind the `analyticsId` flag** plus a `waitlist_signup` event; CSP widened for
+- [x] ~~**GA4 behind the `analyticsId` flag**~~ (code deleted 2026-09-15) plus a `waitlist_signup` event; CSP widened for
       the Google domains.
-- [x] **Consent banner** and a footer "cookies" button to withdraw; copy in all 10
+- [x] ~~**Consent banner**~~ (deleted 2026-09-15) and a footer "cookies" button to withdraw; copy in all 10
       languages; `gtag.js` is not loaded without consent.
 - [x] **A six-question FAQ** in all 10 languages plus `FAQPage` markup built by the
       generator from those same keys (verified on en, ru, ka).
@@ -64,7 +64,7 @@ Repositories:
       from `www.neighbro.place` to the apex preserving the path; and "seo: short browser
       cache for html" — 300 seconds instead of thirty days for pages, `robots.txt` and
       `sitemap.xml`. Verified by request (rules take up to half a minute to propagate).
-- [x] **Privacy policy** — GA4 added to the processors, the cookies section rewritten.
+- [x] **Privacy policy** — GA4 added to the processors (removed 2026-09-10), the cookies section rewritten.
 - [x] **SPEC** — sections on addresses and languages, and on analytics and consent.
 - [x] **`deploy/run-node.sh`** — Node in a container locally, on the runner in CI.
 
