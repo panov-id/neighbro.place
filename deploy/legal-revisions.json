@@ -8,12 +8,12 @@
     "privacy": {
       "date": "2026-09-16",
       "reaccept": "required",
-      "sha256": "e76000602d1f14ecba6bd9e7d7f5e5888e7a6113b69597e0b51904b2b93cc775"
+      "sha256": "03208e4d5104b9f645250911bebd866ad5f8b04fdf231791d2651a61ec6baa24"
     },
     "terms": {
       "date": "2026-09-16",
       "reaccept": "required",
-      "sha256": "acad4dd1af87c3c20a7682f18db67abbfe420236b4e8da456ebd5a37bebdadf4"
+      "sha256": "179b4176591badd148e8bc0a8a085cdb5aadc8db564d42bee2a73d344b456c5f"
     }
   }
 }
