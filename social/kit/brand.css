@@ -1,0 +1,59 @@
+/* neighbro.place — tokens from landing/index.html :root.
+   Near-black ground, brass gold, Unbounded for display: the premium face. */
+
+.slide {
+  --bg: #0c0b09; --panel: #14120e; --panel-2: #26221a; --border: #3d3624;
+  --fg: #ede8dd; --muted: #8a8172; --muted-2: #a39a88;
+  --accent: #c6a24e; --accent-ink: #1a1509; --accent-text: #d4b262; --accent-deep: #a98a3c;
+  --chrome: #a39a88; --line: #2e2a20; --line-strong: #6a5d39;
+  --on-accent-muted: rgba(26, 21, 9, .8); --on-accent-line: rgba(26, 21, 9, .26);
+
+  --l-bg: #e9e6dd; --l-panel: #f4f1e8; --l-panel-2: #ded9cc; --l-border: #1e1b14;
+  --l-fg: #181510; --l-muted: #5f5a4e; --l-muted-2: #5c5749; --l-accent-text: #735b25; --l-line: rgba(30, 27, 20, .2);
+
+  --sans: "Golos Text", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --disp: "Unbounded", "Golos Text", sans-serif;
+  --disp-w: 800; --disp-track: -.035em; --disp-lh: .98;
+  --h1: 108px; --h2: 88px; --h3: 64px; --st: 92px; --site: 96px;
+
+  --shade-a: rgba(12, 11, 9, .6); --shade-b: rgba(12, 11, 9, .2);
+  --shade-c: rgba(12, 11, 9, .8); --shade-d: rgba(12, 11, 9, .97);
+  --photo-filter: saturate(.85) contrast(1.06);
+  --phone-body: #030302; --phone-edge: #3a3222; --phone-tilt: 0deg;
+  --grain: .14;
+}
+
+.mark { display: flex; align-items: center; gap: 14px; font: 800 26px/1 var(--disp); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); }
+.mark svg { width: 38px; height: 38px; color: var(--accent); }
+.tone-accent .mark svg { color: var(--accent-ink); }
+
+/* crop marks: every slide is a printed field-study plate */
+.crop { position: absolute; width: 34px; height: 34px; z-index: 7; border-color: var(--accent); border-style: solid; border-width: 0; opacity: .85; }
+.crop.tl { left: 30px; top: 30px; border-left-width: 2px; border-top-width: 2px; }
+.crop.tr { right: 30px; top: 30px; border-right-width: 2px; border-top-width: 2px; }
+.crop.bl { left: 30px; bottom: 30px; border-left-width: 2px; border-bottom-width: 2px; }
+.crop.br { right: 30px; bottom: 30px; border-right-width: 2px; border-bottom-width: 2px; }
+.tone-accent .crop { border-color: var(--accent-ink); }
+
+/* plate label running up the right edge of a cover */
+.plate { position: absolute; right: 42px; top: 50%; z-index: 7; transform: translateY(-50%); writing-mode: vertical-rl;
+  font: 500 19px/1 var(--mono); letter-spacing: .34em; text-transform: uppercase; color: var(--accent-text); white-space: nowrap; }
+.plate b { color: var(--fg); font-weight: 500; }
+.t-cover .body { right: 130px; }
+
+.t-avatar { background: var(--bg); }
+.av-logo { width: 560px; height: 560px; color: var(--accent); }
+.t-highlight { background: var(--accent); }
+
+/* editorial: a slow magazine about neighbours — paper, serif, brass */
+.slide {
+  --e-head-font: "PT Serif", serif; --e-head-w: 400; --e-head-size: 110px; --e-head-track: -.02em; --e-head-case: none;
+  --e-head-color: #f4ede0; --e-accent-on-photo: #e8c878; --e-cta-size: 132px;
+  --e-paper: #efe8da; --e-ink: #1d1a14; --e-muted: #6b6252; --e-accent: #8a6a24;
+}
+.e-word, .e-head { font-style: italic; }
+.tone-paper .mark { color: var(--e-ink); }
+.tone-paper .crop { border-color: var(--e-accent); }
+/* moving slides: the phrase in the serif of the editorial pages */
+.slide { --m-phrase-font: italic 400 84px/1.08 "PT Serif", serif; }

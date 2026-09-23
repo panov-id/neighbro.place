@@ -1,0 +1,50 @@
+window.POST = {
+  rubric: { en: "Now showing", ru: "Сейчас в прокате" },
+  slides: [
+    {
+      type: "poster",
+      facade: 2,
+      object: true,
+      art: "ladder",
+      presents: "A neighbro production",
+      laurel: "Official selection · 4th floor festival",
+      title: "The Ladder",
+      tagline: { en: "Borrowed for two hours.\nReturned with a cake.", ru: "" },
+      critic: { en: "— the 4th floor", ru: "" },
+      billing: "Starring the 2nd floor · the 4th floor · one ladder · one lemon cake · runtime 4 h 20 min · in cinemas never · on your block soon",
+    },
+    {
+      type: "poster",
+      art: "ladder",
+      presents: "A neighbro production",
+      laurel: "Official selection · 4th floor festival",
+      title: "The Ladder",
+      tagline: { en: "Borrowed for two hours.\nReturned with a cake.", ru: "Одолжили на два часа. Вернули с тортом." },
+      critic: { en: "— the 4th floor", ru: "" },
+      billing: "Starring the 2nd floor · the 4th floor · one ladder · one lemon cake · runtime 4 h 20 min · in cinemas never · on your block soon",
+    },
+    {
+      type: "reviews",
+      eyebrow: { en: "What the critics say", ru: "Что говорят критики" },
+      items: [
+        { stars: 5, q: { en: "I cried at the cake.", ru: "Я плакал на торте." }, by: { en: "3rd floor", ru: "" } },
+        { stars: 5, q: { en: "Finally, someone returned something.", ru: "Наконец-то кто-то что-то вернул." }, by: { en: "the building manager", ru: "" } },
+        { stars: 4, q: { en: "Two hours? It was four.", ru: "Два часа? Было четыре." }, by: { en: "the ladder", ru: "" } },
+      ],
+    },
+    {
+      type: "card",
+      eyebrow: { en: "Based on a true line", ru: "По реальной строке" },
+      title: { en: "It started\nwith one line", ru: "Всё началось с одной строки" },
+      card: { tag: { en: "building · 100 m", ru: "" }, text: { en: "Anyone lending a ladder for the afternoon?", ru: "" }, time: "3:58" },
+      note: { en: "One line on neighbro. 4 h 20 min on screen. The rest is cinema.", ru: "Одна строка в neighbro. 4 ч 20 мин на экране. Остальное — кино." },
+    },
+    {
+      type: "cta",
+      eyebrow: { en: "Coming soon to your block", ru: "Скоро в твоём районе" },
+      title: { en: "Your block\nis the cast", ru: "Твой район — это актёры" },
+      action: { en: "Request access — link in bio", ru: "Запросить доступ — ссылка в профиле" },
+      chip: { en: "by invitation · soon", ru: "по приглашению · скоро" },
+    },
+  ],
+};
