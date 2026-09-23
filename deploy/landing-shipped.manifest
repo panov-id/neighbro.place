@@ -27,6 +27,7 @@ sw.js
 fonts.css
 fonts-georgian.css   # armenian is sosed's alone — neighbro publishes no Armenian page
 fonts/*.woff2
+fonts/OFL-*.txt     # the fonts' licences, fetched by scripts/font-licenses.sh
 
 # pictures: the shared assets and one social sheet per language
 img/*.jpg
