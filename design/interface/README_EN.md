@@ -13,8 +13,9 @@ landing serves, not a copy of it.
 | Sheet | What it shows |
 |---|---|
 | [`foundations.svg`](./foundations.svg) | both themes with their contrast counted, the accents, the type scale, controls, a feed card, chat bubbles |
-| [`03-feed.svg`](./03-feed.svg) | the neighbourhood feed: phone at 390×844 and a wide screen in three columns |
+| [`03-feed.svg`](./03-feed.svg) | the neighbourhood feed: device at 390×844 and a wide screen in three columns |
 | `01`…`17` | the rest of the screens from [`../../docs/`](../../docs/), one sheet each |
+| [`17-stickers.svg`](./17-stickers.svg) | screen 16: the small fixed set of standard reaction stickers, tapped in a conversation and at a table (in the alpha) |
 | [`03-feed-shape.svg`](./03-feed-shape.svg) | this product's shape: a bar of four, a hard accent shadow on what just arrived, a one-at-a-time viewer |
 
 ## Where the shape comes from
@@ -41,7 +42,7 @@ offset shadows and no radius at all on its content.
 | outgoing | the shadow **mirrors to −3×3** — it always falls away from whoever spoke |
 | avatar, keys | **squares** |
 | chosen | **a ring in the accent**, not a fill |
-| phone | 42 / 30 |
+| device frame | 42 / 30 |
 
 Two things are shown rather than written: the plate at the foot of the feed
 **fades out** — messages melt — and a chat's header carries the **countdown** of

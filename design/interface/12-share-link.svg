@@ -48,8 +48,8 @@
   <g transform="translate(48,256)">
     <text x="0" y="0" class="brow">THE HIDDEN MENU</text>
     <rect x="0" y="14" width="390" height="844" rx="42" fill="#14120e" stroke="#3a331f" stroke-width="2"/>
-    <clipPath id="screen41"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
-    <g clip-path="url(#screen41)">
+    <clipPath id="screen39"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
+    <g clip-path="url(#screen39)">
     <g transform="translate(8,22)">
       <rect x="0" y="0" width="374" height="828" rx="30" fill="#0c0b09"/>
       <g opacity="0.45">
@@ -85,8 +85,8 @@
   <g transform="translate(525,256)">
     <text x="0" y="0" class="brow">THE WARNING</text>
     <rect x="0" y="14" width="390" height="844" rx="42" fill="#14120e" stroke="#3a331f" stroke-width="2"/>
-    <clipPath id="screen42"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
-    <g clip-path="url(#screen42)">
+    <clipPath id="screen40"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
+    <g clip-path="url(#screen40)">
     <g transform="translate(8,22)">
       <rect x="0" y="0" width="374" height="828" rx="30" fill="#0c0b09"/>
       <text x="187" y="30" class="mono" text-anchor="middle">9:41</text>
@@ -114,8 +114,8 @@
   <g transform="translate(48,1266)">
     <text x="0" y="0" class="brow">THE HIDDEN MENU</text>
     <rect x="0" y="14" width="390" height="844" rx="42" fill="#f4f1e8" stroke="#1e1b14" stroke-width="2"/>
-    <clipPath id="screen43"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
-    <g clip-path="url(#screen43)">
+    <clipPath id="screen41"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
+    <g clip-path="url(#screen41)">
     <g transform="translate(8,22)">
       <rect x="0" y="0" width="374" height="828" rx="30" fill="#e9e6dd"/>
       <g opacity="0.45">
@@ -151,8 +151,8 @@
   <g transform="translate(525,1266)">
     <text x="0" y="0" class="brow">THE WARNING</text>
     <rect x="0" y="14" width="390" height="844" rx="42" fill="#f4f1e8" stroke="#1e1b14" stroke-width="2"/>
-    <clipPath id="screen44"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
-    <g clip-path="url(#screen44)">
+    <clipPath id="screen42"><rect x="8" y="22" width="374" height="828" rx="30"/></clipPath>
+    <g clip-path="url(#screen42)">
     <g transform="translate(8,22)">
       <rect x="0" y="0" width="374" height="828" rx="30" fill="#e9e6dd"/>
       <text x="187" y="30" class="mono" text-anchor="middle">9:41</text>
