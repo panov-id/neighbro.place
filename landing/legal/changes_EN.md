@@ -1,8 +1,14 @@
 # Neighbro — What changed in the documents
 
-**Last updated: 16 September 2026**
+**Last updated: 2 November 2026**
 
 Each new edition of the Terms, the Privacy Policy or the Community Guidelines is listed here, newest first, in a few plain lines. The documents themselves are the text that applies; this page only tells you where to look.
+
+## Edition of 2 November 2026
+
+**Privacy Policy**
+
+- **A mark on a lost notice without signing in** (§3, §5): anyone can say "I saw it" on a lost notice's public page. To hold such marks to the same limits, we keep a key for 24 hours: a hash of your IP address (IPv6 by its /64), browser user agent and language, under a salt that changes daily. The raw values are not stored. This is the one exception to "we do not fingerprint your browser".
 
 ## Edition of 16 September 2026 (the Guidelines are dated 15 September)
 
